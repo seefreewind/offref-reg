@@ -1,12 +1,12 @@
-# OFFREF-REG
+# OFFREF-REG v1.1.0
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23366652.svg)](https://doi.org/10.5281/zenodo.23366652)
+The strict shared-exon comparison gives Spearman ρ = −0.052 and 155/318 concordant directions (48.7%). Reapplying the earlier numerical tolerance leaves 154/316 (48.7%). These values describe model agreement. The 400 core identities and predictions are unchanged.
 
-Verified archive: **v1.0.1**, DOI **10.5281/zenodo.23366652**. This version supersedes v1.0.0, whose SVG hashes were not synchronized with its integrity manifest. Numeric scientific source data did not change.
+See [revision](revision/README.md) for Tables S19–S21, Figure 1, model configuration and reproduction commands. The [v1.0.1 archive](https://zenodo.org/records/23366652) preserves the original release. [All versions](https://doi.org/10.5281/zenodo.23366582).
 
 A frozen reliability audit of AlphaGenome and Borzoi predictions for complete human non-reference insertions.
 
-## Reproduce figures and check the frozen inputs
+## Reproduce historical figures and check the frozen inputs
 
 Python 3.10+:
 
@@ -28,7 +28,7 @@ The figure builder reads frozen values; it does not recompute primary statistics
 
 ## Frozen evidence
 
-400 loci / 387 genes; 318 jointly finite and 82 without common scorable exon support. Off-reference cross-model rho −0.1113027120530779, sign concordance 149/318. Reference panel 500 variants / 473 genes. GNRS biological calibration remains descriptive at 9/33 usable loci. The reference comparator does not isolate reference absence as a causal effect.
+400 loci / 387 genes; 318 jointly finite and 82 without common scorable exon support. Historical scoring only, cross-model rho −0.1113027120530779, sign concordance 149/318. Reference panel 500 variants / 473 genes. GNRS biological calibration remains descriptive at 9/33 usable loci. The reference comparator does not isolate reference absence as a causal effect.
 
 ## Terms and attribution
 

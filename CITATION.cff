@@ -2,9 +2,8 @@ cff-version: 1.2.0
 message: "Please cite the versioned Zenodo archive when reusing this audit."
 title: "OFFREF-REG: frozen sequence-to-function reliability audit"
 type: software
-version: 1.0.1
+version: 1.1.0
 authors:
   - name: OFFREF-REG
 repository-code: "https://github.com/seefreewind/offref-reg"
 license: MIT
-doi: "10.5281/zenodo.23366652"

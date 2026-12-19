@@ -1,0 +1,11 @@
+Step,Removed,Remaining,Any failure incl. overlap
+Catalogue,0,32969,0
+GNRS reservation,33,32936,33
+Absent chromosome,0,32936,0
+Left flank <524288,540,32396,540
+Right flank <524288,425,31971,425
+Length >=262144,0,31971,0
+Stratified core,,400,
+Joint scoring,82,318,82
+Separate extension,,67,
+Robustness within core,,100,

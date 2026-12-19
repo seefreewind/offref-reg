@@ -1,6 +1,6 @@
 # Data and output terms
 
-**AlphaGenome outputs and derivatives in `source_data/`, `qa/frozen_bundle.json`, `tables/`, `supplementary/` and `figures/` are subject to the [AlphaGenome Output Terms of Use](https://deepmind.google.com/science/alphagenome/output-terms). By using this information, you agree to those terms. They are not licensed under MIT.**
+**AlphaGenome outputs and derivatives in revision/, `source_data/`, `qa/frozen_bundle.json`, `tables/`, `supplementary/` and `figures/` are subject to the [AlphaGenome Output Terms of Use](https://deepmind.google.com/science/alphagenome/output-terms). By using this information, you agree to those terms. They are not licensed under MIT.**
 
 The [services terms](https://deepmind.google.com/science/alphagenome/terms) permit publication/sharing with conspicuous notice. Output use is restricted to non-commercial research and remains subject to the applicable restrictions on model training, clinical use and misleading representation. Consult the linked binding terms; the terms effective on the output-generation date apply. This audit's Phase1R3 outputs were generated in October 2026; output terms were verified on 14 October 2026 (effective 9 October 2026).
 
